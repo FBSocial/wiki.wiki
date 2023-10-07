@@ -53,14 +53,10 @@ https://fanbook.mobi/channel/open?channel_id=567890
 将链接指定为：
 
 ```
-https://fanbook.mobi/mp/<id>
+https://host/path?your_queries&fb_redirect&open_type=mp
 ```
 
-将 `id` 改为小程序 id 即可打开小程序。由于现在 Fanbook 还没有小程序管理平台，所以这个 id 是通过网页地址的 base64 编码生成。注意生成的编码中不应包含 URI 格式中的特殊字符，可以使用下面的 JS 代码生成：
-
-```javascript
-encodeURIComponent(btoa(url));
-```
+在任意 URL 的查询参数中添加 `fb_redirect&open_type=mp`，这一规则短期内不会改变。
 
 ### 示例
 
