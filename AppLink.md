@@ -63,7 +63,7 @@ https://host/path?your_queries&fb_redirect&open_type=mp
 例如想要使用小程序打开网站 https://open.fanbook.mobi。可以将链接写成：
 
 ```
-https://fanbook.mobi/mp/aHR0cHM6Ly9vcGVuLmZhbmJvb2subW9iaQ==
+https://open.fanbook.mobi?fb_redirect&open_type=mp
 ```
 
 ## 打开圈子
